@@ -46,10 +46,12 @@ sudo dnf install -y git gcc g++ cmake openssl openssl-devel sqlite3 sqlite-devel
 curl https://sh.rustup.rs -sSf | sh
 ```
 
-#### Node.js
-After the installation, install Node.js and nvm with the script on [their website](https://nodejs.org/en/download)
-
 For other distros, or if you have issues installing them, please refer to their documentation.
+
+#### Node.js
+Install Node.js and nvm with the script on [their website](https://nodejs.org/en/download)
+
+**\*\*Restart your shell if you have just installed cargo and nvm\*\***
 
 ### 1. Clone the source from our repo
 ```
@@ -58,12 +60,12 @@ git clone https://github.com/jheanlee/Aqueduct.git
 
 ### 2. Switch to the directory and create a build directory
 ```
-cd Aqueduct && mkdir build
+cd Aqueduct && mkdir build && cd build
 ```
 
 ### 3. Run CMake
 ```
-cmake . ..
+cmake ..
 ```
 
 Note: If `Could NOT find OpenSSL` error appears, try commenting out (add a `#` at the beginning of the line) `set(OPENSSL_USE_STATIC_LIBS TRUE)` in `CMakeLists.txt`.
