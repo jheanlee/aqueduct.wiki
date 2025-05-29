@@ -10,7 +10,7 @@ Currently, there are binaries for the following platforms:
 |-------------|-----------------------------------|
 | linux-amd64 | For Linux on x86-64 based systems |
 | linux-arm64 | For Linux on arm based systems    |
-| mac-apple   | For macOS on Apple silicon        |
+| mac-arm64   | For macOS on Apple silicon        |
 
 If your platform is not here, or binaries do not run on your machine, you should use other methods.
 You can view details about the pre-compiled binaries on the [Pre-Compiled Binaries](https://github.com/jheanlee/Aqueduct/wiki/Pre%E2%80%90Compiled-Binaries) page
@@ -80,4 +80,4 @@ Now you should see the directories `aqueduct-server` and `aqueduct-client` in th
 
 ***
 
-We will continue expand deploy options in the future.
+We will continue to expand deploy options in the future.
