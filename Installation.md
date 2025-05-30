@@ -42,7 +42,7 @@ curl https://sh.rustup.rs -sSf | sh
 
 ##### Fedora (dnf)
 ```
-sudo dnf install -y git gcc g++ cmake openssl openssl-devel sqlite3 sqlite-devel libuuid-devel cli11-devel json-devel && \
+sudo dnf install -y git gcc g++ cmake openssl openssl-devel perl sqlite3 sqlite-devel libuuid-devel cli11-devel json-devel && \
 curl https://sh.rustup.rs -sSf | sh
 ```
 
